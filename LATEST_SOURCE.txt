@@ -1,0 +1,1 @@
+Source file used: emergency_alert_gates_auto_close_leak_alarm_light_no_delay.tsx
